@@ -1,0 +1,17 @@
+{
+  "name": "rtl-visual-merchandising-planogram",
+  "displayName": "Trưng bày hàng hóa (Visual Merchandising) và sơ đồ kệ hàng Planogram",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-visual-merchandising-planogram",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Trưng bày hàng hóa (Visual Merchandising) và sơ đồ kệ hàng Planogram - Thiết kế sơ đồ trưng bày kệ hàng (Planogram) và nguyên tắc Visual | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-visual-merchandising-planogram cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-visual-merchandising-planogram"
+  ]
+}
